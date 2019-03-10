@@ -1,6 +1,6 @@
 # React Snippets - Contribution Guide
 
-## Use this [snippet template](../templates/react-snippet-template.md) to write a new snippet.
+## Use this [snippet template](https://github.com/petrovicstefanrs/30_seconds_of_knowledge/blob/master/templates/react-snippet-template.md) to write a new snippet.
 
 - **Snippet filenames** must correspond to the title of the snippet. For example, if your snippet is titled `### AwesomeComponent` the filename should be `AwesomeComponent.md`.
   - Use `TitleCase`, not `camelCase`, `kebab-case` or `snake_case` when naming components.
