@@ -1,6 +1,6 @@
 # Interview Questions Snippets - Contribution Guide
 
-## Use this [snippet template](../templates/interview-snippet-template.md) to write a new snippet.
+## Use this [snippet template](https://github.com/petrovicstefanrs/30_seconds_of_knowledge/blob/master/templates/interview-snippet-template.md) to write a new snippet.
 
 - **Snippet filenames** must be descriptive of the theme explored inside the question.
   - Use `kebab-case`, not `camelCase` or `snake_case`.
