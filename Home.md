@@ -18,9 +18,9 @@ This project is using **Gitflow Workflow**, to be sure you know how to contribut
 ## Snippets Contributing
 
 Detailed explanations on how to contribute to snippets and write new ones can be found here:
-- [Javascript Guide](Javascript-Snippets)
-- [React Guide](React-Snippets)
-- [CSS Guide](CSS-Snippets)
-- [Interview Questions Guide](Interview-Questions-Snippets)
-- [PHP Guide](PHP-Snippets)
-- [Python Guide](Python-Snippets)
+- <img src="https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Fseravo.fi%2Fuploads%2Fseravo%2F2013%2F06%2FJavaScript-logo.png&f=1" height=12 /> [Javascript Guide](Javascript-Snippets)
+- <img src="https://cdn4.iconfinder.com/data/icons/logos-3/600/React.js_logo-512.png" height=12 /> [React Guide](React-Snippets)
+- <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3d%2FCSS.3.svg%2F730px-CSS.3.svg.png&f=1" height=12 /> [CSS Guide](CSS-Snippets)
+- <img src="https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Ficons.iconarchive.com%2Ficons%2Fpixelkit%2Fflat-jewels%2F512%2FChat-icon.png&f=1" height=12 /> [Interview Questions Guide](Interview-Questions-Snippets)
+- <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fproglib.io%2Fwp-content%2Fuploads%2F2017%2F04%2Flogo-php-adbac78231.png&f=1" height=12 /> [PHP Guide](PHP-Snippets)
+- <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc3%2FPython-logo-notext.svg%2F1200px-Python-logo-notext.svg.png&f=1" height=12 /> [Python Guide](Python-Snippets)
