@@ -1,6 +1,6 @@
 # Javascript Snippets - Contribution Guide
 
-## Use this [snippet template](../templates/javascript-snippet-template.md) to write a new snippet.
+## Use this [snippet template](https://github.com/petrovicstefanrs/30_seconds_of_knowledge/blob/master/templates/javascript-snippet-template.md) to write a new snippet.
 
 - **Snippet filenames** must correspond to the title of the snippet. For example, if your snippet is titled `### awesomeSnippet` the filename should be `awesomeSnippet.md`.
   - Use `camelCase`, not `kebab-case` or `snake_case`.
