@@ -1,4 +1,4 @@
-# React Snippets Contribution Guide
+# React Snippets - Contribution Guide
 
 - **Snippet filenames** must correspond to the title of the snippet. For example, if your snippet is titled `### AwesomeComponent` the filename should be `AwesomeComponent.md`.
   - Use `TitleCase`, not `camelCase`, `kebab-case` or `snake_case` when naming components.
