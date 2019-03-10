@@ -1,6 +1,6 @@
 # Python Snippets - Contribution Guide
 
-## Use this [snippet template](../templates/python-snippet-template.md) to write a new snippet.
+## Use this [snippet template](https://github.com/petrovicstefanrs/30_seconds_of_knowledge/blob/master/templates/python-snippet-template.md) to write a new snippet.
 
 - **Snippet filenames** must correspond to the title of the snippet and to the function name. For example, if your snippet is titled `### awesome_snippet` the filename should be `awesome_snippet.md` and the function name should be `awesome_snippet`.
   - Use `snake_case`, not `kebab-case` or `camelCase`.
