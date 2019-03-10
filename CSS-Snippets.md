@@ -1,6 +1,6 @@
 # CSS Snippets - Contribution Guide
 
-## Use this [snippet template](../templates/css-snippet-template.md) to write a new snippet.
+## Use this [snippet template](https://github.com/petrovicstefanrs/30_seconds_of_knowledge/blob/master/templates/css-snippet-template.md) to write a new snippet.
 
 - **Snippet filenames** must correspond to the title of the snippet. For example, if your snippet is titled `### Awesome snippet` the filename should be `awesome-snippet.md`.
   - Use `kebab-case`, not `camelCase` or `snake_case`.
