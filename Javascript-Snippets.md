@@ -23,15 +23,6 @@
 - It is not mandatory but highly appreciated if you provide **test cases** and/or performance tests (we recommend using [jsPerf](https://jsperf.com/)).
 - You can start creating a new snippet, by using the [snippet template](snippet-template.md) to format your snippets.
 
-### Writing tests
-- Before writing any tests run `npm run packager` script. It will update test directory to include new snippets as well as update old ones if needed.
-- **DO NOT MODIFY THE _30s.js file** under test directory.
-- We are using [Jest](https://jestjs.io/) for testing.
-- Write tests under `snippetName.test.js` file. If you have trouble doing so, check out tests of other snippets.
-- Be sure to run `npm run test`. It is going to run all tests for all snippets.
-- Make a new pull request **only if all the tests are passing**.
-- If your snippet belongs in the `browser` category, some tests might not work exactly as expected. Check [Jest's Docs](https://jestjs.io/docs/en/getting-started) for additional information.
-
 ### Additional guidelines and conventions regarding snippets
 
 - When describing snippets, refer to methods, using their full name. For example, use `Array.prototype.reduce()`, instead of `reduce()`.
