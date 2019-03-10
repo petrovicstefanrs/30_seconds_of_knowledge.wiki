@@ -1,5 +1,7 @@
 # CSS Snippets - Contribution Guide
 
+## Use this [snippet template](../templates/css-snippet-template.md) to write a new snippet.
+
 - **Snippet filenames** must correspond to the title of the snippet. For example, if your snippet is titled `### Awesome snippet` the filename should be `awesome-snippet.md`.
   - Use `kebab-case`, not `camelCase` or `snake_case`.
 - **Snippet titles** should be the same as the name of the function that is present in the snippet.
@@ -23,4 +25,3 @@
 - Snippets *should* solve real-world problems, no matter how simple.
 - Snippets *can* be abstract enough to be applied to different scenarios.
 - Snippets *can* showcase creative efforts as long as something useful in real-world problems can be learned from them.
-- You *should* use this [snippet template](css-snippet-template.md) to start writing new your snippet.
