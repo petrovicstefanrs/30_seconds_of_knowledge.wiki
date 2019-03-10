@@ -1,4 +1,4 @@
-# Welcome to the 30 Seconds of Knowledge wiki!
+# 30 Seconds of Knowledge Wiki
 
 ## General
 
