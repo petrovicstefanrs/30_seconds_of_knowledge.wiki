@@ -22,3 +22,5 @@ Detailed explanations on how to contribute to snippets and write new ones can be
 - [React Guide](React-Snippets)
 - [CSS Guide](CSS-Snippets)
 - [Interview Questions Guide](Interview-Questions-Snippets)
+- [PHP Guide](PHP-Snippets)
+- [Python Guide](Python-Snippets)
