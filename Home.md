@@ -25,3 +25,4 @@ Detailed explanations on how to contribute to snippets and write new ones can be
 - <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fproglib.io%2Fwp-content%2Fuploads%2F2017%2F04%2Flogo-php-adbac78231.png&f=1" height=12 /> [PHP Guide](PHP-Snippets)
 - <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc3%2FPython-logo-notext.svg%2F1200px-Python-logo-notext.svg.png&f=1" height=12 /> [Python Guide](Python-Snippets)
 - <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F73%2FRuby_logo.svg%2F1024px-Ruby_logo.svg.png&f=1" height=12 /> [Ruby Guide](Ruby-Snippets)
+- <img src="https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Fgreengerong.github.io%2Fimages%2Fblog_img%2Framda-logo.png&f=1" height=12 /> [Ramda Guide](Ramda-Snippets)
