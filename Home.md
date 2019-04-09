@@ -3,7 +3,7 @@
 ## General
 
 Here you will find all the info needed to help and contribute the *30SoK Project*.
-All contributions are welcome, but will be reviewed before merging to ensure the same coding style is enforced throughout the codebase.
+All contributions are welcome but will be reviewed before merging to ensure the same coding style is enforced throughout the codebase.
 
 You can check the issues on this repo to see what stuff needs some work. This is a good place to start helping. 
 
@@ -27,3 +27,17 @@ Detailed explanations on how to contribute to snippets and write new ones can be
 - <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F73%2FRuby_logo.svg%2F1024px-Ruby_logo.svg.png&f=1" height=12 /> [Ruby Guide](Ruby-Snippets)
 - <img src="https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Fgreengerong.github.io%2Fimages%2Fblog_img%2Framda-logo.png&f=1" height=12 /> [Ramda Guide](Ramda-Snippets)
 - <img src="https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fraw.githubusercontent.com%2Fisocpp%2Flogos%2Fmaster%2Fcpp_logo.png&f=1" height=12 /> [C++ Guide](Cpp-Snippets)
+
+## Snippet Issue Rules
+
+Most of the snippets are provided by other great open-source repositories. If you find a bug, a typo or any other issue in the snippet please submit a PR or open an Issue to the source repo.
+
+The list for snippet repos can be found bellow:
+- Javascript Snippets: [30 Seconds of Code / Issues](https://github.com/30-seconds/30-seconds-of-code/issues)
+- CSS Snippets: [30 Seconds of CSS / Issues](https://github.com/30-seconds/30-seconds-of-css/issues)
+- Interview Questions: [30 Seconds of Interviews / Issues](https://github.com/30-seconds/30-seconds-of-interviews/issues)
+- React Snippets: [30 Seconds of React / Issues](https://github.com/30-seconds/30-seconds-of-react/issues)
+- PHP Snippets: [30 Seconds of PHP / Issues](https://github.com/appzcoder/30-seconds-of-php-code/issues)
+- Python Snippets: [30 Seconds of Python / Issues](https://github.com/kriadmin/30-seconds-of-python-code/issues)
+- Ruby Snippets: [30 Seconds of Ruby / Issues](https://github.com/florianjosefreheis/30-seconds-of-ruby/issues)
+- C++ Snippets: [30 Seconds of C++ / Issues](https://github.com/Bhupesh-V/30-seconds-of-cpp/issues)
